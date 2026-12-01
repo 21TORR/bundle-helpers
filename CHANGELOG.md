@@ -1,3 +1,11 @@
+2.4.0
+=====
+
+* (improvement) Require Symfony 8.1+ and PHP 8.5+.
+* (improvement) Type bundles as `Symfony\Component\DependencyInjection\Kernel\BundleInterface`.
+* (feature) Add `TagIndexFromStaticMethodPass` as replacement for the deprecated `defaultIndexMethod` of tagged locators / iterators.
+
+
 2.3.2
 =====
 
