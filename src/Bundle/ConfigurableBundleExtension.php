@@ -4,7 +4,7 @@ namespace Torr\BundleHelpers\Bundle;
 
 use Symfony\Component\Config\Definition\ConfigurationInterface;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
-use Symfony\Component\HttpKernel\Bundle\BundleInterface;
+use Symfony\Component\DependencyInjection\Kernel\BundleInterface;
 
 /**
  * Base bundle extension, that receives the parsed config + container builder and can modify
