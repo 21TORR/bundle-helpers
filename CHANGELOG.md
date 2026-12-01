@@ -2,6 +2,7 @@
 =====
 
 * (improvement) Require Symfony 8.1+ and PHP 8.5+.
+* (improvement) Move `symfony/http-kernel` to dev dependencies, as it is only used in tests.
 * (improvement) Type bundles as `Symfony\Component\DependencyInjection\Kernel\BundleInterface`.
 * (feature) Add `TagIndexFromStaticMethodPass` as replacement for the deprecated `defaultIndexMethod` of tagged locators / iterators.
 
